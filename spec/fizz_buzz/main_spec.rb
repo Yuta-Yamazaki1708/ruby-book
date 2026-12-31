@@ -1,7 +1,7 @@
 require 'open3'
 
 RSpec.describe 'main.rb' do
-  let(:file_path) { File.expand_path('../lib/fizz_buzz/main.rb', __dir__) }
+  let(:file_path) { File.expand_path('../../lib/fizz_buzz/main.rb', __dir__) }
   context '正常系の場合' do
     it 'プログラムが正常終了すること' do
       stdout, _stderr, status = *Open3.capture3("ruby #{file_path} 3")
