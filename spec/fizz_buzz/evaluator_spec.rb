@@ -1,4 +1,4 @@
-RSpec.describe Evaluator do # rubocop:disable Metrics/BlockLength
+RSpec.describe Evaluator do
   context '15の倍数の場合' do
     inputs = [-15, 0, 15]
     inputs.each do |i|
