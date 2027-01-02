@@ -3,3 +3,10 @@ Style/FrozenStringLiteralComment:
 
 AllCops:
   NewCops: disable
+  TargetRubyVersion: 4.0
+
+Metrics/BlockLength:
+  Exclude:
+    - 'spec/**/*.rb'
+
+

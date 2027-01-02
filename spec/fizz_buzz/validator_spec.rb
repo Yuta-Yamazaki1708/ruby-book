@@ -1,4 +1,4 @@
-RSpec.describe Validator do # rubocop:disable Metrics/BlockLength
+RSpec.describe Validator do
   let(:validator) { Validator.new(input) }
 
   context '入力がない場合' do
